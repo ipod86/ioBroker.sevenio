@@ -324,7 +324,7 @@ The `sms.lastStatus` state contains a human-readable translation of the seven.io
 ## License
 MIT License
 
-Copyright (c) 2026 ipod86 <david@graef.email>
+Copyright (c) 2026-2027 ipod86 <david@graef.email>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
